@@ -112,20 +112,24 @@ describe('projects data', () => {
     );
   });
 
-  it('picks four homepage projects: UDP, ITCH, ESE 5700 MAC, FramePort', () => {
+  it('picks four homepage projects: Pineapple, ALU, UDP, FramePort', () => {
     expect(
       getHomeProjectPicks().map((project) => getProjectSlug(project)),
     ).toEqual([
+      'pineapple-gpu',
+      '8-bit-discrete-transistor-alu',
       '100mbps-udp-ip-stack',
-      'nasdaq-itch',
-      'ese5700-mac',
       'frameport',
     ]);
     expect(getHomeProjectPicks()).toHaveLength(4);
     expect(getHomeProjectPicks().every((project) => project.image)).toBe(true);
     expect(
       getHomeHardwarePicks().map((project) => getProjectSlug(project)),
-    ).toEqual(['100mbps-udp-ip-stack', 'nasdaq-itch', 'ese5700-mac']);
+    ).toEqual([
+      'pineapple-gpu',
+      '8-bit-discrete-transistor-alu',
+      '100mbps-udp-ip-stack',
+    ]);
     expect(
       getHomeSoftwarePicks().map((project) => getProjectSlug(project)),
     ).toEqual(['frameport']);
@@ -148,9 +152,9 @@ describe('projects data', () => {
   it('leads the homepage strip with open source, then the four project cards', () => {
     expect(getHomeFeaturedItems().map((item) => item.title)).toEqual([
       'Open source',
+      'Pineapple GPU P1',
+      '8-bit Discrete Transistor ALU',
       '100 Mbps UDP/IP Stack',
-      'NASDAQ ITCH 5.0 Hardware Parser',
-      'SRAM-Based 4-bit MAC — ESE 5700',
       'FramePort',
     ]);
     expect(getHomeFeaturedItems()[0]?.image).toBe(
@@ -159,14 +163,19 @@ describe('projects data', () => {
     expect(getHomeFeaturedItems()[0]?.desc).toMatch(/3\.0\.8 and 3\.0\.10/);
   });
 
-  it('features the ESE 5700 MAC walkthrough video on the homepage', () => {
-    const mac = getHomeProjectItems().find(
-      (item) => item.title === 'SRAM-Based 4-bit MAC — ESE 5700',
+  it('features Pineapple and ALU motion media on the homepage', () => {
+    const pineapple = getHomeProjectItems().find(
+      (item) => item.title === 'Pineapple GPU P1',
     );
-    expect(mac?.image).toBe('/images/projects/ese5700-mac-poster.webp');
-    expect(mac?.video).toBe('/images/projects/ese5700-mac.mp4');
-    expect(mac?.videoPoster).toBe('/images/projects/ese5700-mac-poster.webp');
-    expect(mac?.href).toBe('https://tmarhguy.github.io/mac-unit/');
+    const alu = getHomeProjectItems().find(
+      (item) => item.title === '8-bit Discrete Transistor ALU',
+    );
+    expect(pineapple?.image).toBe('/images/projects/pineapple-demo.gif');
+    expect(pineapple?.href).toBe('https://tmarhguy.github.io/gpu/');
+    expect(alu?.image).toBe('/images/projects/alu-render.webp');
+    expect(alu?.video).toBe('/images/projects/alu-demo.mp4');
+    expect(alu?.videoPoster).toBe('/images/projects/alu-demo-poster.jpg');
+    expect(alu?.href).toBe('https://alu.tmarhguy.com');
   });
 
   it('links flagship manuals beside their GitHub repos', () => {

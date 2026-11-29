@@ -581,17 +581,18 @@ export function getProjectSlug(project: Project): string {
 
 /**
  * Homepage project strip — four cards in one row (2×2 on small screens).
- * UDP and ITCH for systems datapaths, ESE 5700 MAC for silicon depth,
- * FramePort last as shipped tooling.
+ * Pineapple and the discrete ALU for the first-principles hardware identity,
+ * UDP for FPGA systems datapaths, FramePort last as shipped FPGA tooling.
+ * Tomato leads above this strip in TomatoFeature.
  */
 const HOME_PROJECT_SLUGS = [
+  'pineapple-gpu',
+  '8-bit-discrete-transistor-alu',
   '100mbps-udp-ip-stack',
-  'nasdaq-itch',
-  'ese5700-mac',
   'frameport',
 ] as const;
 
-/** Homepage project picks — UDP, ITCH, ESE 5700 MAC, FramePort. */
+/** Homepage project picks — Pineapple, ALU, UDP, FramePort. */
 export function getHomeProjectPicks(): Project[] {
   return HOME_PROJECT_SLUGS.map((slug) => {
     const project = data.find((entry) => getProjectSlug(entry) === slug);

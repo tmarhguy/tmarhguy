@@ -44,11 +44,14 @@ describe('writing information architecture', () => {
       ),
     ).toEqual(featured.slice(1).map((item) => item.title));
     expect(featured.slice(1).map((item) => item.title)).toEqual([
+      'Pineapple GPU P1',
+      '8-bit Discrete Transistor ALU',
       '100 Mbps UDP/IP Stack',
-      'NASDAQ ITCH 5.0 Hardware Parser',
-      'SRAM-Based 4-bit MAC — ESE 5700',
       'FramePort',
     ]);
+    expect(
+      within(section).getByAltText('Pineapple GPU P1 — project screenshot'),
+    ).toHaveAttribute('src', '/images/projects/pineapple-demo.gif');
     expect(
       within(section).getByAltText('FramePort Open VSX downloads'),
     ).toHaveAttribute(
@@ -57,7 +60,7 @@ describe('writing information architecture', () => {
     );
     expect(
       section.querySelector(
-        'video.home-project-image source[src="/images/projects/ese5700-mac.mp4"]',
+        'video.home-project-image source[src="/images/projects/alu-demo.mp4"]',
       ),
     ).toBeTruthy();
   });

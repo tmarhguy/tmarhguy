@@ -82,6 +82,12 @@ Highlights below — **[all projects →](https://tmarhguy.com/projects/)** · *
 ## Press
 
 <p align="center">
+  <a href="https://3news.com/news/education/tyrone-marhguy-guba-award"><img src="https://img.shields.io/badge/3News-GUBA%202026-1b2fbf?style=flat-square&labelColor=0e1116" alt="3News · GUBA 2026" height="24" /></a>
+  &nbsp;
+  <a href="https://www.graphic.com.gh/news/general-news/tyrone-marhguy-named-as-recipient-of-guba-2026-frontier-innovation-award.html"><img src="https://img.shields.io/badge/Graphic-Online-c8102e?style=flat-square" alt="Graphic Online" height="24" /></a>
+  &nbsp;
+  <a href="https://gubaawards.com/2026-winners/"><img src="https://img.shields.io/badge/GUBA-Frontier%20Innovation-0e1116?style=flat-square&labelColor=f2f1ec&color=1b2fbf" alt="GUBA Frontier Innovation Award" height="24" /></a>
+  &nbsp;
   <a href="https://apnews.com/article/africa-religion-education-ghana-186c67bd473f892c054e5d1f9368b555"><img src="https://img.shields.io/badge/AP-FF322E?style=flat-square&logo=apnews&logoColor=white" alt="Associated Press" height="24" /></a>
   &nbsp;
   <a href="https://www.voanews.com/a/rastafarian-teen-fights-to-keep-dreadlocks/6276979.html"><img src="https://img.shields.io/badge/VOA-0033A0?style=flat-square&logo=voiceofamerica&logoColor=white" alt="Voice of America" height="24" /></a>

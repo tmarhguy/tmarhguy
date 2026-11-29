@@ -533,6 +533,11 @@
 .press-joy-mark > span {
   font-weight: 400;
 }
+.press-3news-mark {
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
 .press-featured .press-feature-caption {
   margin-top: 0.4rem;
   font-size: 0.8125rem;

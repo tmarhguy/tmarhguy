@@ -958,7 +958,6 @@
     "format": "Interview",
     "evidence": "Publisher page or indexed publisher excerpt",
     "checked": "2026-10-01",
-    "featured": "What I’m building now",
     "related": [
       {
         "publisher": "Atinka TV Ghana · Facebook",
@@ -1013,7 +1012,7 @@
     "topic": "Academic milestones",
     "summary": "My announcement of a full scholarship to study Computer Engineering at Penn, with thanks to the people who helped me get there.",
     "format": "Social post",
-    "evidence": "Original public LinkedIn post and publication metadata; engagement snapshot recorded in docs/press/social-research.md.",
+    "evidence": "Original public LinkedIn post and publication metadata.",
     "checked": "2026-10-01",
     "related": [
       {
@@ -1051,7 +1050,7 @@
     "topic": "Academic milestones",
     "summary": "Sharing the moment I checked my results and celebrated eight A1s with friends.",
     "format": "Social post",
-    "evidence": "Original public LinkedIn post and publication metadata; engagement snapshot recorded in docs/press/social-research.md.",
+    "evidence": "Original public LinkedIn post and publication metadata.",
     "checked": "2026-10-01",
     "related": [
       {
@@ -1071,7 +1070,7 @@
     "topic": "Academic milestones",
     "summary": "My account of the awards ceremony: national top scorer and gold in the American Mathematics Olympiad, and silver in the Vanda Science Olympiad.",
     "format": "Social post",
-    "evidence": "Original public LinkedIn post and publication metadata; engagement snapshot recorded in docs/press/social-research.md.",
+    "evidence": "Original public LinkedIn post and publication metadata.",
     "checked": "2026-10-01"
   },
   {
@@ -1083,7 +1082,7 @@
     "topic": "Academic milestones",
     "summary": "Sharing my SAT result and thanking the people who supported my preparation.",
     "format": "Social post",
-    "evidence": "Original public LinkedIn post and publication metadata; engagement snapshot recorded in docs/press/social-research.md.",
+    "evidence": "Original public LinkedIn post and publication metadata.",
     "checked": "2026-10-01"
   },
   {
@@ -1095,7 +1094,7 @@
     "topic": "Rights & education",
     "summary": "Looking back on the admission dispute, the academic milestones that followed, and my next chapter at Penn.",
     "format": "Social post",
-    "evidence": "Original public LinkedIn post and publication metadata; engagement snapshot recorded in docs/press/social-research.md.",
+    "evidence": "Original public LinkedIn post and publication metadata.",
     "checked": "2026-10-01"
   },
   {
@@ -1107,7 +1106,7 @@
     "topic": "Rights & education",
     "summary": "My reflections on school hair rules, inclusion, and what education should make possible.",
     "format": "Social post",
-    "evidence": "Original public LinkedIn post and publication metadata; engagement snapshot recorded in docs/press/social-research.md.",
+    "evidence": "Original public LinkedIn post and publication metadata.",
     "checked": "2026-10-01"
   },
   {
@@ -1175,6 +1174,117 @@
         "title": "Sharing the ALU build in a hardware group",
         "url": "https://www.facebook.com/groups/2793980537487264/posts/4259386080946695/",
         "kind": "Social coverage"
+      }
+    ]
+  },
+  {
+    "id": "guba-frontier-2026",
+    "date": "2026-11-28",
+    "publisher": "3News",
+    "title": "Tyrone Marhguy has won the 2026 GUBA Frontier Innovation Award",
+    "url": "https://3news.com/news/education/tyrone-marhguy-guba-award",
+    "topic": "Engineering",
+    "summary": "Coverage of the GUBA Frontier Innovation Award, with reporting on Tomato, Pineapple, the FPGA work, and the hardware projects behind the honour.",
+    "format": "Article",
+    "featured": "What I’m building now",
+    "evidence": "Publisher page: title and 28 November 2026 publication time verified. Related outlets checked against publisher pages, the official GUBA 2026 winners register, and indexed social permalinks on 29 November 2026.",
+    "checked": "2026-11-29",
+    "related": [
+      {
+        "publisher": "Graphic Online",
+        "title": "Tyrone Marhguy named recipient of GUBA 2026 Frontier Innovation Award",
+        "url": "https://www.graphic.com.gh/news/general-news/tyrone-marhguy-named-as-recipient-of-guba-2026-frontier-innovation-award.html",
+        "kind": "Related reporting"
+      },
+      {
+        "publisher": "YEN",
+        "title": "Tyrone Marhguy: Rastafarian Achimota School Old Boy Wins Award at 2026 GUBA Awards Student Edition",
+        "url": "https://yen.com.gh/education/316475-tyrone-marhguy-rastafarian-achimota-school-boy-wins-award-2026-guba-awards-student-edition/",
+        "kind": "Related reporting"
+      },
+      {
+        "publisher": "Ghana Guardian",
+        "title": "Tyrone Marhguy receives GUBA 2026 Frontier Innovation Award",
+        "url": "https://ghanaguardian.com/tyrone-marhguy-receives-guba-2026-frontier-innovation-award/",
+        "kind": "Related reporting"
+      },
+      {
+        "publisher": "Ghana Guardian",
+        "title": "Ghanaian student Tyrone Marhguy wins Frontier Innovation Award at GUBA 2026",
+        "url": "https://ghanaguardian.com/ghanaian-student-tyrone-marhguy-wins-frontier-innovation-award-at-guba-2026/",
+        "kind": "Related reporting"
+      },
+      {
+        "publisher": "GhanaWeb",
+        "title": "From Dreadlocks Controversy to Global Innovation Award: Tyrone Marhguy’s Remarkable Journey",
+        "url": "https://www.ghanaweb.com/blogs/kwameadzahoamenortor/From-Dreadlocks-Controversy-to-Global-Innovation-Award-Tyrone-Marhguy-s-Remarkable-Journey-21429",
+        "kind": "Related reporting"
+      },
+      {
+        "publisher": "Nsemwokrom",
+        "title": "From dreadlocks court fight to Penn: Tyrone Marhguy wins GUBA Frontier Innovation Award",
+        "url": "https://nsemwokrom.com/tyrone-marhguy-guba-award/",
+        "kind": "Related reporting"
+      },
+      {
+        "publisher": "GHnow",
+        "title": "Tyrone Marhguy bags GUBA innovation award",
+        "url": "https://www.ghnow.com/tyrone-marhguy-bags-guba-innovation-award/",
+        "kind": "Related reporting"
+      },
+      {
+        "publisher": "Ghana Media Hub",
+        "title": "Ghanaian student Tyrone Marguy wins Frontier Innovation Award at GUBA 2026",
+        "url": "https://ghanamediahub.com/ghanaian-student-tyrone-marguy-wins-frontier-innovation-award-at-guba-2026/",
+        "kind": "Related reporting"
+      },
+      {
+        "publisher": "Riddims Ghana Network",
+        "title": "Ghana’s Tyrone Marhguy earns global recognition",
+        "url": "https://riddimsghananetwork.com/ghanas-tyrone-marhguy-earns-global-recognition/",
+        "kind": "Related reporting"
+      },
+      {
+        "publisher": "Chale News",
+        "title": "Rastafarian ex-Achimota student wins GUBA Innovation Award",
+        "url": "https://www.chale.news/rastafarian-ex-achimota-student-wins-ivy-league-engineering-award/",
+        "kind": "Related reporting"
+      },
+      {
+        "publisher": "GUBA Awards",
+        "title": "GUBA Awards 2026 Winners — Students Edition",
+        "url": "https://gubaawards.com/2026-winners/",
+        "kind": "Official register"
+      },
+      {
+        "publisher": "Modern Ghana",
+        "title": "From Ghana to the World: GUBA honours 17 emerging global leaders at inaugural Paris awards",
+        "url": "https://www.modernghana.com/entertainment/84929/from-ghana-to-the-world-guba-honours-17-emerging.html",
+        "kind": "Broader awards report"
+      },
+      {
+        "publisher": "Attractive Mustapha",
+        "title": "GUBA unveils 17 global student award winners at the Eiffel Tower In Paris",
+        "url": "https://attractivemustapha.com/2026/11/27/guba-unveils-17-global-student-award-winners-at-the-eiffel-tower-in-paris/",
+        "kind": "Broader awards report"
+      },
+      {
+        "publisher": "GUBA Awards · Instagram",
+        "title": "Official Frontier Innovation Award announcement",
+        "url": "https://www.instagram.com/gubaawards/p/DgKLCKOtuI9/",
+        "kind": "Social post"
+      },
+      {
+        "publisher": "Voice of KNUST · X",
+        "title": "Breaking: Tyrone Marhguy among the 17 GUBA student award recipients",
+        "url": "https://x.com/Thevokofficial/status/2126410985783111795",
+        "kind": "Social post"
+      },
+      {
+        "publisher": "Tyrone Marhguy · X",
+        "title": "My announcement of the GUBA Frontier Innovation Award",
+        "url": "https://x.com/marhguy_tyrone/status/2126416197096759363",
+        "kind": "Social post"
       }
     ]
   }

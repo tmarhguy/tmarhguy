@@ -54,12 +54,29 @@ export default function PublisherMark({ publisher }: { publisher: string }) {
       </span>
     );
   }
+  if (/MyJoyOnline/i.test(publisher)) {
+    return (
+      <span
+        className="press-publisher-mark press-joy-mark"
+        aria-label={publisher}
+      >
+        myjoy<span>online</span>
+      </span>
+    );
+  }
+  if (publisher === '3News') {
+    return (
+      <span
+        className="press-publisher-mark press-3news-mark"
+        aria-label="3News"
+      >
+        3News
+      </span>
+    );
+  }
   return (
-    <span
-      className="press-publisher-mark press-joy-mark"
-      aria-label={publisher}
-    >
-      myjoy<span>online</span>
+    <span className="press-publisher-mark" aria-label={publisher}>
+      {publisher}
     </span>
   );
 }

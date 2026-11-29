@@ -55,7 +55,7 @@ describe('press archive', () => {
     const oldest = filterPressEntries('', 'All', false);
     const newest = filterPressEntries('', 'All', true);
     expect(oldest[0].date).toBe('2021-03-20');
-    expect(newest[0].date).toBe('2026-07-20');
+    expect(newest[0].date).toBe('2026-11-28');
     expect(pressEntries.map((entry) => entry.id)).toEqual(before);
     expect(formatPressDate('2024')).toBe('2024');
   });

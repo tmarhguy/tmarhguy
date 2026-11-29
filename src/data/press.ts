@@ -38,7 +38,7 @@ export const yearChapters: Record<string, string> = {
   '2023': 'Finishing school, looking ahead',
   '2024': 'From Ghana to Penn',
   '2025': 'A new chapter in Philadelphia',
-  '2026': 'Building from first principles',
+  '2026': 'Frontier innovation, built from first principles',
 };
 export function formatPressDate(date: string) {
   if (date.length === 4) return date;

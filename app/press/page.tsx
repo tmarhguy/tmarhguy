@@ -16,116 +16,94 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 export default function PressPage() {
-  const featured = ['joy-engineering', 'bbc-appeal', 'dw', 'olympiads'].map(
-    (id, index) => {
-      const entry = pressEntries.find((item) => item.id === id)!;
-      return (
-        <article
-          key={entry.id}
-          className={index === 0 ? 'press-lead' : 'press-secondary'}
-        >
-          <div className="press-feature-link">
-            <a
-              href={entry.url}
-              aria-label={`${entry.title} (opens in new tab)`}
-              {...externalAnchorProps(entry.url)}
-            >
-              <SourcePreview
-                url={entry.url}
-                publisher={entry.publisher}
-                imageOverride={
-                  index === 0
-                    ? '/images/projects/alu-demo-poster.jpg'
-                    : index === 3
-                      ? '/images/press-medal-award.png'
-                      : undefined
-                }
-                video={
-                  index === 0 ? '/images/projects/alu-demo.mp4' : undefined
-                }
-                eager
-              />
-            </a>
-            <div className="press-feature-copy">
-              <a href={entry.url} {...externalAnchorProps(entry.url)}>
-                <p className="press-feature-meta">
-                  <PublisherMark publisher={entry.publisher} />
-                  <span>{entry.date.slice(0, 4)}</span>
-                </p>
-                <h2>
-                  {index === 0
+  const featured = [
+    'guba-frontier-2026',
+    'joy-engineering',
+    'bbc-appeal',
+    'dw',
+  ].map((id, index) => {
+    const entry = pressEntries.find((item) => item.id === id)!;
+    return (
+      <article
+        key={entry.id}
+        className={index === 0 ? 'press-lead' : 'press-secondary'}
+      >
+        <div className="press-feature-link">
+          <a
+            href={entry.url}
+            aria-label={`${entry.title} (opens in new tab)`}
+            {...externalAnchorProps(entry.url)}
+          >
+            <SourcePreview
+              url={entry.url}
+              publisher={entry.publisher}
+              imageOverride={
+                index === 1 ? '/images/projects/alu-demo-poster.jpg' : undefined
+              }
+              eager
+            />
+          </a>
+          <div className="press-feature-copy">
+            <a href={entry.url} {...externalAnchorProps(entry.url)}>
+              <p className="press-feature-meta">
+                <PublisherMark publisher={entry.publisher} />
+                <span>{entry.date.slice(0, 4)}</span>
+              </p>
+              <h2>
+                {index === 0
+                  ? 'GUBA Frontier Innovation Award'
+                  : index === 1
                     ? 'Building a computer brain from scratch'
-                    : index === 1
+                    : index === 2
                       ? 'Winning the right to attend Achimota'
-                      : index === 2
-                        ? 'Starting school after a court victory'
-                        : 'National top scorer in the American Mathematics Olympiad'}
-                </h2>
-              </a>
-              {index > 0 && (
-                <p className="press-feature-caption">
-                  <a href={entry.url} {...externalAnchorProps(entry.url)}>
-                    {index === 1
+                      : 'Starting school after a court victory'}
+              </h2>
+            </a>
+            {index > 0 && (
+              <p className="press-feature-caption">
+                <a href={entry.url} {...externalAnchorProps(entry.url)}>
+                  {index === 1
+                    ? '8-bit discrete transistor ALU · interactive board model.'
+                    : index === 2
                       ? 'A court victory against exclusion over my Rastafarian dreadlocks.'
-                      : index === 2
-                        ? 'Enrolling after the ruling, with exams already underway.'
-                        : 'American Mathematics Olympiad gold and Vanda Science Olympiad silver.'}
-                  </a>
-                  {id === 'dw' && (
-                    <>
-                      {' '}
-                      I later{' '}
-                      <a
-                        className="press-inline-related"
-                        href={
-                          pressEntries.find(
-                            (item) => item.id === 'class-results',
-                          )!.url
-                        }
-                        {...externalAnchorProps(
-                          pressEntries.find(
-                            (item) => item.id === 'class-results',
-                          )!.url,
-                        )}
-                      >
-                        topped my class in Physics and Elective Maths
-                      </a>
-                      .
-                    </>
-                  )}
-                  {id === 'olympiads' && (
-                    <>
-                      {' '}
-                      I also earned{' '}
-                      <a
-                        className="press-inline-related"
-                        href={
-                          pressEntries.find((item) => item.id === 'wassce')!.url
-                        }
-                        {...externalAnchorProps(
-                          pressEntries.find((item) => item.id === 'wassce')!
-                            .url,
-                        )}
-                      >
-                        eight A1s in the 2023 WASSCE
-                      </a>
-                      .
-                    </>
-                  )}
-                </p>
-              )}
-              {index === 0 && (
-                <p className="press-feature-summary">
-                  8-bit discrete transistor ALU · interactive board model.
-                </p>
-              )}
-              <span className="sr-only"> (opens in new tab)</span>
-            </div>
+                      : 'Enrolling after the ruling, with exams already underway.'}
+                </a>
+                {id === 'dw' && (
+                  <>
+                    {' '}
+                    I later{' '}
+                    <a
+                      className="press-inline-related"
+                      href={
+                        pressEntries.find(
+                          (item) => item.id === 'class-results',
+                        )!.url
+                      }
+                      {...externalAnchorProps(
+                        pressEntries.find(
+                          (item) => item.id === 'class-results',
+                        )!.url,
+                      )}
+                    >
+                      topped my class in Physics and Elective Maths
+                    </a>
+                    .
+                  </>
+                )}
+              </p>
+            )}
+            {index === 0 && (
+              <p className="press-feature-summary">
+                National coverage of the inaugural GUBA Student Edition honour
+                for Tomato, Pineapple, and the hardware work behind them.
+              </p>
+            )}
+            <span className="sr-only"> (opens in new tab)</span>
           </div>
-        </article>
-      );
-    },
-  );
+        </div>
+      </article>
+    );
+  });
   return (
     <PageWrapper>
       <div className="press-page">
